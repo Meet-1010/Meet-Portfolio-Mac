@@ -4,43 +4,89 @@
     "image": "/image.png",
     "title": "Udhyog Unity",
     "description": "UdhyogUnity is a platform dedicated to connecting cities through local businesses. Our mission is to empower local businesses and build stronger communities through digital transformation.",
-    "tags": ["React", "React Router", "Framer Motion", "Bootstrap", "Firebase"],
+    "tags": [
+      "React",
+      "React Router",
+      "Framer Motion",
+      "Bootstrap",
+      "Firebase"
+    ],
     "repoLink": "https://github.com/Meet-1010/UdhyogUnity",
     "demoLink": "https://udhyogunity.netlify.app/"
   },
   {
     "id": 2,
+    "image": "/Impulse_IDE.png",
+    "title": "Impulse IDE",
+    "description": " Developed an AI-powered, cross-platform IDE alternative for Arduino developers to streamline coding, debugging, and compilation. Engineered seamless hardware integration to auto-detect connected boards and dynamically select appropriate AI chat models. Implemented intelligent error detection that automatically analyzes compilation failures and provides context-aware fixes.",
+    "tags": [
+      "Node.js",
+      "Electron",
+      "Vite",
+      "SerialPort",
+      "AI MODEL APIs (Gemini/ OpenAI/ Claude)"
+    ],
+    "repoLink": null,
+    "demoLink": null
+  },
+  {
+    "id": 3,
     "image": "/pokedex.png",
     "title": "Pokedex - React Fun Project",
     "description": "A React-based Pokédex project that integrates the PokéAPI to display comprehensive Pokémon data including stats, abilities, and types. The application emphasizes component reusability, efficient state management, and responsive UI design.",
-    "tags": ["React", "Tailwind CSS", "PokeAPI", "Axios", "API Integration", "JSON Data Handling"],
+    "tags": [
+      "React",
+      "Tailwind CSS",
+      "PokeAPI",
+      "Axios",
+      "API Integration",
+      "JSON Data Handling"
+    ],
     "repoLink": "https://github.com/Meet-1010/PokeDex_React_Project",
     "demoLink": "https://pokedex-react-project.onrender.com"
   },
   {
-    "id": 3,
+    "id": 4,
     "image": "/Metherium.png",
     "title": "Metherium - My Own Business",
     "description": "Metherium is a creative digital brand focused on building culture through bold art and design. More than just stickers, it represents a community-driven platform that blends identity and expression through a modern web experience. The site is built using React, React Router DOM, Tailwind CSS, and JavaScript, delivering a clean UI, smooth navigation, and strong brand storytelling.",
-    "tags": ["React", "React Router Dom", "Javascript", "Tailwind CSS", "Message Passing Interface"],
+    "tags": [
+      "React",
+      "React Router Dom",
+      "Javascript",
+      "Tailwind CSS",
+      "Message Passing Interface"
+    ],
     "repoLink": "https://github.com/nate1029/metherium-studio",
     "demoLink": "https://metherium.studio/"
   },
   {
-    "id": 4,
+    "id": 5,
     "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "title": "Task Management App",
     "description": "Developed a PHP & MySQL Task Manager with full CRUD capability, handling task creation, modification, deletion, and display through dynamic PHP pages and structured database queries. Integrated frontend with server-side logic to deliver a functional productivity tool.",
-    "tags": ["PHP", "HTML", "CSS", "MySQL"],
+    "tags": [
+      "PHP",
+      "HTML",
+      "CSS",
+      "MySQL"
+    ],
     "repoLink": "https://github.com/Meet-1010/Task-Manager",
     "demoLink": null
   },
   {
-    "id": 5,
+    "id": 6,
     "image": "/realEstate.png",
     "title": "Real-Estate App",
     "description": "Created an advanced real estate full stack web application using Next.js and Babel. Integrated and customized APIs to fetch and display real-time property data, including listings, prices, and amenities, empowering users with comprehensive and up-to-date information.",
-    "tags": ["React", "Nextjs", "Firebase", "Framer Motion", "Axios", "React Router Dom"],
+    "tags": [
+      "React",
+      "Nextjs",
+      "Firebase",
+      "Framer Motion",
+      "Axios",
+      "React Router Dom"
+    ],
     "repoLink": "https://github.com/Meet-1010/Real-Estate",
     "demoLink": "https://real-estate08.netlify.app/"
   }

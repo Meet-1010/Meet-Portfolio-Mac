@@ -12,56 +12,39 @@ import terminalpng from "../assets/terminal.png"
 import mailpng from "../assets/mail.png"
 
 const Dock = ({windowState, setWindowState}) => {
-
+  const apps = [
+    { name: "Finder", icon: finderpng, action: () => setWindowState(state => ({...state, welcome: true})), class: "icon2 finder welcome" },
+    { name: "Github", icon: githubpng, action: () => setWindowState(state => ({...state, github: true})), class: "icon2 github" },
+    { name: "Notes", icon: notepng, action: () => setWindowState(state => ({...state, note: true})), class: "icon2 note" },
+    { name: "Resume", icon: pdfpng, action: () => setWindowState(state => ({...state, resume: true})), class: "icon2 pdf iconlink" },
+    { name: "Calendar", icon: calendarpng, action: () => window.open("https://calendar.google.com/", "_blank"), class: "icon2 calender" },
+    { name: "Spotify", icon: spotifypng, action: () => setWindowState(state => ({...state, spotify: true})), class: "icon2 spotify iconspotify" },
+    { name: "Mail", icon: mailpng, action: () => window.open("mailto:meetsc04@gmail.com", "_blank"), class: "icon2 mail" },
+    { name: "LinkedIn", icon: linkpng, action: () => window.open("https://www.linkedin.com/in/meet-chauhan-5574a4264/", "_blank"), class: "icon2 link iconlink" },
+    { name: "Terminal", icon: terminalpng, action: () => setWindowState(state => ({...state, cli: true})), class: "icon2 cli" }
+  ];
 
   return (
-    <footer className='dock'>
-        <div 
-        onClick={() => {setWindowState(state => ({...state, welcome: true})) }}
-        className="icon">
-            <img src={finderpng} className='icon2 finder welcome' alt="" />
-        </div>
-        <div 
-        onClick={() => {setWindowState(state => ({...state, github: true})) }}
-        className="icon">
-            <img src={githubpng} className='icon2 github' alt="" />
-        </div>
-        <div 
-        onClick={() => {setWindowState(state => ({...state, note: true})) }}
-        className="icon">
-            <img src={notepng} className='icon2 note' alt="" />
-        </div>
-        <div 
-        onClick={() => {setWindowState(state => ({...state, resume: true})) }}
-        className="icon">
-            <img src={pdfpng} className='icon2 pdf iconlink' alt="" />
-        </div>
-        <div
-        onClick={() => {window.open("https://calendar.google.com/", "_blank")}}
-        className="icon">
-            <img src={calendarpng} className='icon2 calender' alt="" />
-        </div>
-        <div 
-        onClick={() => {setWindowState(state => ({...state, spotify: true})) }}
-        className="icon">
-            <img src={spotifypng} className='icon2 spotify iconspotify' alt="" />
-        </div>
-        <div 
-        onClick={()=>{window.open("mailto:meetsc04@gmail.com", "_blank")}}
-        className="icon">
-            <img src={mailpng} className='icon2 mail' alt="" />
-        </div>
-        <div 
-        onClick={()=>{window.open("https://www.linkedin.com/in/meet-chauhan-5574a4264/", "_blank")}}
-        className="icon">
-            <img src={linkpng} className='icon2 link iconlink' alt="" />
-        </div>
-        <div 
-        onClick={() => {setWindowState(state => ({...state, cli: true})) }}
-        className="icon">
-            <img src={terminalpng} className='icon2 cli' alt="" />
-        </div>
-    </footer>
+    <>
+      <footer className='dock desktop-dock'>
+        {apps.map((app, index) => (
+            <div key={index} className="icon" onClick={() => { app.action() }}>
+                <img src={app.icon} className={app.class} alt={app.name} />
+            </div>
+        ))}
+      </footer>
+
+      <div className="mobile-desktop-grid">
+         {apps.map((app, index) => (
+             <div key={index} className="mobile-app-icon" onClick={() => { app.action() }}>
+                 <div className="icon-container">
+                     <img src={app.icon} className={app.class} alt={app.name} />
+                 </div>
+                 <span>{app.name}</span>
+             </div>
+         ))}
+      </div>
+    </>
   )
 }
 

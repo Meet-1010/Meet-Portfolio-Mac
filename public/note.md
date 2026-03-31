@@ -71,7 +71,30 @@ const PROJECTS: Project[] = [
 ];
 
 // --------------------------------------------------
-// 4. EDUCATION
+// 4. EXPERIENCE
+// --------------------------------------------------
+
+interface Experience {
+  role: string;
+  company: string;
+  period: string;
+  description: string[];
+}
+
+const EXPERIENCE: Experience[] = [
+  {
+    role: "Full Stack Developer Intern",
+    company: "Rishabh Software",
+    period: "Jan 2026 – Present",
+    description: [
+      "Contributing to full-stack web application development and maintenance",
+      "Developing backend APIs and interactive frontend user interfaces"
+    ]
+  }
+];
+
+// --------------------------------------------------
+// 5. EDUCATION
 // --------------------------------------------------
 
 const EDUCATION = [
@@ -95,7 +118,7 @@ const EDUCATION = [
 ];
 
 // --------------------------------------------------
-// 5. TECHNICAL SKILLS
+// 6. TECHNICAL SKILLS
 // --------------------------------------------------
 
 const SKILLS = {
@@ -105,10 +128,12 @@ const SKILLS = {
 };
 
 // --------------------------------------------------
-// 6. ACHIEVEMENTS & CERTIFICATIONS
+// 7. ACHIEVEMENTS & CERTIFICATIONS
 // --------------------------------------------------
 
 const ACHIEVEMENTS = [
+  "Secured 8th Rank at AceHack 5.0 (Rajasthan's largest MLH-partnered 36-hour national hackathon hosted by UEM Jaipur, March 2026)",
+  "AWS Cloud Practitioner Essentials Certificate",
   "Authored research paper: UdhyogUnity - A Digital Platform for Local Home Businesses (September 2025)",
   "Introduction to Internet of Things – NPTEL (80/100)",
   "Computer Network and Internet Protocol – NPTEL (78/100)",
@@ -122,6 +147,7 @@ export {
   PROFILE,
   SUMMARY,
   PROJECTS,
+  EXPERIENCE,
   EDUCATION,
   SKILLS,
   ACHIEVEMENTS,

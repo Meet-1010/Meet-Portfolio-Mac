@@ -13,19 +13,33 @@ const Nav = ({windowState, setWindowState}) => {
             </div>
 
             <div className="nav-item">
-                <p>Meet Chauhan</p>
+                <p
+                className="nav-link"
+                onClick={() => {setWindowState(state => ({...state, welcome: true})) }}
+                >Meet Chauhan</p>
             </div>
 
             <div className="nav-item">
-                <p>File</p>
+                <p
+                className="nav-link"
+                onClick={() => {setWindowState(state => ({...state, resume: true})) }}
+                >File</p>
             </div>
 
-            <div className="nav-item">
-                <p>Window</p>
+            <div className="nav-item dropdown-container">
+                <p className="nav-link">Window</p>
+                <div className="dropdown-menu">
+                    <p onClick={() => setWindowState(state => ({...state, welcome: true}))}>Finder</p>
+                    <p onClick={() => setWindowState(state => ({...state, github: true}))}>Github</p>
+                    <p onClick={() => setWindowState(state => ({...state, note: true}))}>Notes</p>
+                    <p onClick={() => setWindowState(state => ({...state, resume: true}))}>Resume</p>
+                    <p onClick={() => setWindowState(state => ({...state, spotify: true}))}>Spotify</p>
+                    <p onClick={() => setWindowState(state => ({...state, cli: true}))}>Terminal</p>
+                </div>
             </div>
 
             <div className="nav-item terminal">
-                <p
+                <p className="nav-link"
                 onClick={() => {setWindowState(state => ({...state, cli: true})) }}
                 >Terminal</p>
             </div>

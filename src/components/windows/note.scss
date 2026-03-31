@@ -19,3 +19,15 @@
 .note-window code {
   white-space: pre;
 }
+
+@media (max-width: 768px) {
+    .note-window {
+        padding: 0.8rem;
+        font-size: 0.75rem;
+    }
+
+    .note-window pre, .note-window code {
+        white-space: pre-wrap !important;
+        word-break: break-all;
+    }
+}

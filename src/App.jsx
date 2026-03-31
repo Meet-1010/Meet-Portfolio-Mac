@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import './app.scss'
 import Dock from './components/Dock'
 import Nav from './components/Nav'
@@ -10,9 +10,11 @@ import Spotify from './components/windows/Spotify'
 import Cli from './components/windows/Cli'
 import { github } from 'react-syntax-highlighter/dist/esm/styles/hljs'
 import Finder from './components/windows/Finder'
+import BootScreen from './components/BootScreen'
 
 function App() {
 
+  const [isBooting, setIsBooting] = useState(true)
   const [windowState, setWindowState] = useState({
     welcome: true,
     github: false,
@@ -21,6 +23,18 @@ function App() {
     spotify: false,
     cli: false
   })
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsBooting(false)
+    }, 3200) // Duration matches the CSS animation
+
+    return () => clearTimeout(timer)
+  }, [])
+
+  if (isBooting) {
+    return <BootScreen />
+  }
 
   return (
     <main>

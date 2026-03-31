@@ -108,6 +108,7 @@ Happy exploring! 🚀
                     welcomeMessage={welcomeMessage}
                     promptLabel={'MeetChauhan:~$'}
                     promptLabelStyle={{ color: '#00ff00' }}
+                    autoFocus={window.innerWidth <= 768}
                 />
             </div>
         </MacWindow>
